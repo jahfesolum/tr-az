@@ -1,0 +1,4 @@
+#EXTM3U
+
+https://raw.githubusercontent.com/hayatiptv/iptv/master/Azerbaycan.m3u
+https://iptv-org.github.io/iptv/countries/tr.m3u
